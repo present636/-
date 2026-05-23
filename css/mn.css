@@ -1,0 +1,107 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "微软雅黑", sans-serif;
+    color: #000000; /* 所有文字都是黑色 */
+}
+
+body {
+    background: #ffffff;
+    padding: 40px 0;
+}
+
+/* 简历整体 */
+.resume {
+    width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 2px solid #6cadf7;
+    border-radius: 5px;
+}
+
+/* 大标题 */
+.resume-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* 每个模块：浅蓝边框 + 浅蓝底色 */
+.section {
+    border: 1px solid #8cc4f7;
+    background-color: #f0f7ff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+/* 模块标题 */
+.section-title {
+    font-size: 19px;
+    background-color: #5a9de8;
+    color: #ffffff;
+    padding: 6px 15px;
+    display: inline-block;
+    border-radius: 3px;
+    margin-bottom: 18px;
+}
+
+/* 基本信息布局 */
+.base-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.info-left {
+    width: 72%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.info-item {
+    width: 50%;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.label {
+    font-weight: bold;
+    display: inline-block;
+    width: 90px;
+}
+
+/* 照片 */
+.photo-box {
+    width: 25%;
+    text-align: center;
+}
+
+.photo-box img {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+    border: 1px solid #8cc4f7;
+}
+
+/* 列表样式 */
+.list {
+    padding-left: 20px;
+}
+
+.list li {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+/* 视频 */
+.video-box {
+    margin-top: 20px;
+    text-align: center;
+}
+
+video {
+    border: 1px solid #8cc4f7;
+}
